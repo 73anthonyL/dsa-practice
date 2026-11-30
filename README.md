@@ -55,6 +55,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | [Climbing Stairs](https://neetcode.io/problems/climbing-stairs/question?list=neetcode150) | [C++](solutions/neetcode/climbing_stairs.cpp) | `O(n)` | `O(1)` |
 | [Duplicate Integer](https://neetcode.io/problems/duplicate-integer/question?list=neetcode150) | [C++](solutions/neetcode/duplicate_integer.cpp) | `O(n)` | `O(n)` |
 | [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode/question?list=neetcode150) | [C++](solutions/neetcode/encode_and_decode_strings.cpp) | `O(n + m)` | `O(1)` |
+| [Longest Consecutive Sequence](https://neetcode.io/problems/longest-consecutive-sequence/question?list=neetcode150) | [C++](solutions/neetcode/longest_consecutive_sequence.cpp) | `O(n)` | `O(n)` |
 | [Min Cost Climbing Stairs](https://neetcode.io/problems/min-cost-climbing-stairs/question?list=neetcode150) | [C++](solutions/neetcode/min_cost_climbing_stairs.cpp) | `O(n)` | `O(1)` |
 
 ## Repository layout
