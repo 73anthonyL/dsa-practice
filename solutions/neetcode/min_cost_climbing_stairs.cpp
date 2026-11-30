@@ -1,8 +1,3 @@
-// problem: https://neetcode.io/problems/min-cost-climbing-stairs/
-// topic: dynamic programming
-// time: O(n)
-// space: O(1)
-// done
 class Solution {
 public:
     int minCostClimbingStairs(vector<int>& cost) {
