@@ -56,6 +56,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [C++](solutions/leetcode/0560_subarray_sum_equals_k.cpp) | `O(n)` | `O(n)` |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | [SQL](solutions/leetcode/0584_find_customer_referee.sql) | `O(n)` | `O(1)` |
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | [SQL](solutions/leetcode/0595_big_countries.sql) | `O(n)` | `O(1)` |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [C++](solutions/leetcode/0739_daily_temperatures.cpp) | `O(n)` | `O(n)` |
 
 ## NeetCode
 
