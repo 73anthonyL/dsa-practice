@@ -49,6 +49,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii/) | Medium | [C++](solutions/leetcode/0137_single_number_ii.cpp) | `O(n)` | `O(1)` |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | [Python](solutions/leetcode/0141_linked_list_cycle.py) | `O(n)` | `O(1)` |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | [C++](solutions/leetcode/0198_house_robber.cpp) | `O(n)` | `O(n)` |
+| 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [C++](solutions/leetcode/0322_coin_change.cpp) | `O(amount * n)` | `O(amount)` |
 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Easy | [Python](solutions/leetcode/0404_sum_of_left_leaves.py) | `O(n)` | `O(h)` |
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | [Python](solutions/leetcode/0455_assign_cookies.py) | `O(n log n + m log m)` | `O(n + m)` |
 
