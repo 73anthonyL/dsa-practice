@@ -55,6 +55,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | [Python](solutions/leetcode/0455_assign_cookies.py) | `O(n log n + m log m)` | `O(n + m)` |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [C++](solutions/leetcode/0560_subarray_sum_equals_k.cpp) | `O(n)` | `O(n)` |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | [SQL](solutions/leetcode/0584_find_customer_referee.sql) | `O(n)` | `O(1)` |
+| 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | [SQL](solutions/leetcode/0595_big_countries.sql) | `O(n)` | `O(1)` |
 
 ## NeetCode
 
