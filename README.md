@@ -71,6 +71,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | [Duplicate Integer](https://neetcode.io/problems/duplicate-integer/question?list=neetcode150) | [C++](solutions/neetcode/duplicate_integer.cpp) | `O(n)` | `O(n)` |
 | [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode/question?list=neetcode150) | [C++](solutions/neetcode/encode_and_decode_strings.cpp) | `O(n + m)` | `O(1)` |
 | [Longest Consecutive Sequence](https://neetcode.io/problems/longest-consecutive-sequence/question?list=neetcode150) | [C++](solutions/neetcode/longest_consecutive_sequence.cpp) | `O(n)` | `O(n)` |
+| [Max Area of Island](https://neetcode.io/problems/max-area-of-island/question?list=neetcode150) | [C++](solutions/neetcode/max_area_of_island.cpp) | `O(n * m)` | `O(n * m)` |
 | [Min Cost Climbing Stairs](https://neetcode.io/problems/min-cost-climbing-stairs/question?list=neetcode150) | [C++](solutions/neetcode/min_cost_climbing_stairs.cpp) | `O(n)` | `O(1)` |
 | [Number of Islands](https://neetcode.io/problems/count-number-of-islands/question?list=neetcode150) | [C++](solutions/neetcode/number_of_islands.cpp) | `O(n * m)` | `O(n * m)` |
 | [Products of Array Except Self](https://neetcode.io/problems/products-of-array-discluding-self/question?list=neetcode150) | [C++](solutions/neetcode/products_of_array_except_self.cpp) | `O(n)` | `O(n)` |
