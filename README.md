@@ -58,6 +58,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | [SQL](solutions/leetcode/0595_big_countries.sql) | `O(n)` | `O(1)` |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [C++](solutions/leetcode/0739_daily_temperatures.cpp) | `O(n)` | `O(n)` |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | [SQL](solutions/leetcode/1068_product_sales_analysis_i.sql) | `O(n + m)` | `O(m)` |
+| 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/leetcode/1148_article_views_i.sql) | `O(n log n)` | `O(n)` |
 
 ## NeetCode
 
