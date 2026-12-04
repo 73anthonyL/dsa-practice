@@ -61,6 +61,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/leetcode/1148_article_views_i.sql) | `O(n log n)` | `O(n)` |
 | 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | [SQL](solutions/leetcode/1378_replace_employee_id_with_the_unique_identifier.sql) | `O(n + m)` | `O(m)` |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [SQL](solutions/leetcode/1683_invalid_tweets.sql) | `O(n)` | `O(1)` |
+| 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | [SQL](solutions/leetcode/1757_recyclable_and_low_fat_products.sql) | `O(n)` | `O(1)` |
 
 ## NeetCode
 
