@@ -93,6 +93,7 @@ LANGUAGES = {
     ".rs": "Rust",
     ".rb": "Ruby",
     ".swift": "Swift",
+    ".sql": "SQL",
 }
 
 HEADER_LINE = re.compile(
