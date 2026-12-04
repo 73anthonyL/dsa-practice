@@ -26,6 +26,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | [Python](solutions/leetcode/0027_remove_element.py) | `O(n)` | `O(n)` |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Python](solutions/leetcode/0035_search_insert_position.py) | `O(log n)` | `O(1)` |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [C++](solutions/leetcode/0049_group_anagrams.cpp) | `O(n * k log k)` | `O(n * k)` |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | [Python](solutions/leetcode/0058_length_of_last_word.py) | `O(n)` | `O(1)` |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | [Python](solutions/leetcode/0067_add_binary.py) | `O(n)` | `O(n)` |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Python](solutions/leetcode/0069_sqrtx.py) | `O(1)` | `O(1)` |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | [Python](solutions/leetcode/0070_climbing_stairs.py) | `O(n)` | `O(n)` |
