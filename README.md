@@ -59,6 +59,7 @@ Space complexity excludes the output. `h` is the height of the tree.
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [C++](solutions/leetcode/0739_daily_temperatures.cpp) | `O(n)` | `O(n)` |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | [SQL](solutions/leetcode/1068_product_sales_analysis_i.sql) | `O(n + m)` | `O(m)` |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [SQL](solutions/leetcode/1148_article_views_i.sql) | `O(n log n)` | `O(n)` |
+| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | [SQL](solutions/leetcode/1378_replace_employee_id_with_the_unique_identifier.sql) | `O(n + m)` | `O(m)` |
 
 ## NeetCode
 
